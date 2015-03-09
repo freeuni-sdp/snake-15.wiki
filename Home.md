@@ -11,11 +11,26 @@
 ### ტექნოლოგია
 * პროგრამირების ენა Java
 * შემოთავაზებული არქიტექტურა იძლევა UI ტექნოლოგისს ჩანაცვლების საშუალებას
-* პირველი რეალიზაცია Terminal-ი
-*
+* პირველი რეალიზაცია laterna.terminal-ი
+* შემდგომი რეალიზაციები laterna.gui და Swing
 
-![LevelView](LevelView.PNG)
+### თამაშის მიმდინარეობა
+**LevelView** ში ხდება Level-ის არჩევა
+![LevelView](wiki/LevelView.PNG)
 
-![MazeView](MazeView.PNG)
+**MazeView** თამაში წაგებამდე
+![MazeView](wiki/MazeView.PNG)
 
-![GameOverView](GameOverView.PNG)
+**GameOverView** ქულების ჩვენება
+![GameOverView](wiki/GameOverView.PNG)
+
+### დამატებითი მოთხოვნები
+უნდა იყოს შესაძლებელი თამაშის გაფართოება. მაგალითად View-ების დამატება:
+* სირთულის არჩევა
+* ბოლოში High score-ების ჩვენება
+* High score-ის შემთხვევაში მოთამაშის სახელის შეყვანა და ა.შ.
+
+* Level-ების დამატება
+* Level-იდან Level-ზე ავტომატური გადასვლა
+* თამაშის შეჩერება Pause
+* თამაშის ჩაწერა და აღდგენა
