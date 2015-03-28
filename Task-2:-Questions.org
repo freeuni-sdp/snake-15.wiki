@@ -22,7 +22,8 @@ TODO - აქ ჩაწერეთ თქვენი პასუხი
 TODO - აქ ჩაწერეთ თქვენი პასუხი
 
 ### 8. დააკვირდით რორგორ გამოიყენება `Level` და `Topology` ახსენით დანიშნულება. აღწერეთ მსგავსება (თუ შეინიშნება) `Strategy` პატერნთან.
-TODO - აქ ჩაწერეთ თქვენი პასუხი
+Level Class გვევლინება ე.წ Context კლასად რომელსაც აქვს Strategy ობიექტზე Reference . სტრატეგია Level Class-ს კონსტრუქტორში ეთითება: Level(String name, Topology topology, Populator generator). გვაქვს Strategy interface სახელად Topology რომელსაც მხოლოდ 1 მეთოდი getNextTo() აქვს. გვაქვს ასევე მისი კონკრეტული იმპლემენტაცია EndlessTopology, რომლის კონკრეტული იმპლემენტაციაც არის SphericTopology და სწორედ ეს სტრატეგია ეთითება App-ის main მეთოდში Level-ს შექმნისას: 
+Level level1 = new Level("Very Simple Level",new SphericTopology(),new SingleMousePopulator()); თავდაპირველ Snake-ში მეტი Strategy-ს იმპლემენტაცია არ გვაქვს თუმცა ამ პრობლემის ამგვარი გადაწყვეტა შესაძლებლობას გვაძლევს ნებისმიერ დროს განვავრცოთ ამოცანა და დავუმატოთ სხვა Topology Strategy -ები სხვა Level-ებისთვის, გავართულოთ თამაში და გავამრავალფეროვნოთ
 
 ### 9. იპოვეთ სად არის გამოყენებული `View Controller` და რა მიზნით?
 TODO - აქ ჩაწერეთ თქვენი პასუხი
