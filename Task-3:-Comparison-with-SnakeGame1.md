@@ -22,6 +22,7 @@ terminal.putCharacter('$');
 * `public void keyPressed(KeyEvent e)`
 * `public void keyReleased(KeyEvent e)`
 * `public void keyTyped(KeyEvent e) `
+
 რა თქმა უნდა გვეცვლება ხატვის ფუნქციაც, ეს ცვლილება მოხდება ჩვენს მიერ შექმნილ _JPanel_ - ის შვილობილ კლასში `public void paint(Graphics graphics);` მეთოდში, ამასთანავე მოგვიწევს ამ კლასისთვის ინფორმაციის მიწოდება დაფის შესახებ და შეიძლება ობსერვერ პატერნის გამოყენება ამ შემთხვევაში. სავარაუდოდ ეს არის იმ ცვლილებების სია რომელთა განხორციელებაც მომიწევდა.
 
 ### #8. GameOver
